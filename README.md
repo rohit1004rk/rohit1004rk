@@ -6,9 +6,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&height=45&lines=Web+Development+Enthusiast;MERN+Stack+Developer;AI%2FML+%26+NLP+Learner;DSA+in+C%2B%2B;Open+to+Internships" alt="Typing intro" />
 
-<img src="https://komarev.com/ghpvc/?username=rohit1004rk&label=Profile%20views&color=0A66C2&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/rohit1004rk?label=Followers&logo=github&style=for-the-badge&color=181717" alt="Followers" />
-<img src="https://img.shields.io/github/stars/rohit1004rk/rohit_portfolio?label=Stars&logo=github&style=for-the-badge&color=181717" alt="Stars" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rohit1004rk&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/rohit1004rk?label=Followers&logo=github&style=flat&color=555555" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/rohit1004rk/rohit_portfolio?label=Stars&logo=github&style=flat&color=555555" alt="Stars" />
+</p>
 
 </div>
 
@@ -80,11 +82,6 @@
 *(More in my [Portfolio](https://rohit-portfolio-qv9p.onrender.com/) and [Repositories](https://github.com/rohit1004rk?tab=repositories))*
 
 ---
-
-## 🎓 Education
-
-**Supaul College of Engineering**, Supaul, Bihar
-B.Tech CSE (AI) · 2023 – 2027 (Expected) · **CGPA 7.71 / 10**
 
 ## 🏆 Achievements
 
