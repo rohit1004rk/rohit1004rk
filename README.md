@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Rohit Kumar
 
-### 🚀 MERN Stack Developer | 🤖 AI/ML & NLP | 🎓 B.Tech CSE (AI) Student
+### 🚀 MERN Stack Developer | 🤖 AI/ML & NLP | 🎓 B.Tech CSE (AI)
 
 Open to internships · Patna, Bihar, India
 
@@ -16,7 +16,7 @@ Open to internships · Patna, Bihar, India
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech CSE (Artificial Intelligence), graduating May 2027
+- 🎓 B.Tech CSE (Artificial Intelligence)
 - 💻 Building full-stack apps with React, Node.js, Express and MongoDB
 - 🤖 Working on ML and NLP projects with Python
 - 🧠 Practising DSA in C++
