@@ -2,7 +2,9 @@
 
 # Hi 👋, I'm Rohit Kumar
 
-### Full Stack Developer
+### MERN Stack Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&height=45&lines=Web+Development+Enthusiast;MERN+Stack+Developer;AI%2FML+%26+NLP+Learner;DSA+in+C%2B%2B;Open+to+Internships" alt="Typing intro" />
 
 <img src="https://komarev.com/ghpvc/?username=rohit1004rk&label=Profile%20views&color=0A66C2&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/rohit1004rk?label=Followers&logo=github&style=for-the-badge&color=181717" alt="Followers" />
@@ -62,16 +64,6 @@
 
 ---
 
-## 💼 Experience
-
-**MERN Stack Development Intern** · Edulogy Institute · *Oct 2026 – Nov 2026*
-- Built and deployed a full-stack portfolio with REST APIs and an admin dashboard
-
-**AI/ML Intern** · InternPe · *Apr 2026 – Jun 2026*
-- Built ML pipelines (Pandas, NumPy) and trained Logistic Regression, Decision Tree and Random Forest models
-
----
-
 ## 🚀 Featured Projects
 
 ### 🩺 AI-Based Medical Report Explanation Assistant
@@ -94,17 +86,17 @@
 **Supaul College of Engineering**, Supaul, Bihar
 B.Tech CSE (AI) · 2023 – 2027 (Expected) · **CGPA 7.71 / 10**
 
-## 🏆 Achievements & Certifications
+## 🏆 Achievements
 
 - 🥇 1st Place, Webathon (College Technical Club)
 - 🥈 2nd Place, College Coding Contest (College Coding Club)
-- 📘 NPTEL (IIT Kharagpur): DBMS and Soft Skill Development, both Elite
-- 🌐 Cisco: Cybersecurity, Python and C++ Essentials
+- 📘 NPTEL (IIT Kharagpur): Database Management System, Elite
+- 🌐 Cisco: Python Essentials and C++ Essentials
 - 🎓 IIT Bombay Spoken Tutorial: Advanced C++ (90%)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -112,7 +104,15 @@ B.Tech CSE (AI) · 2023 – 2027 (Expected) · **CGPA 7.71 / 10**
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit1004rk&layout=compact&card_width=500&bg_color=0B0F14&title_color=FFB454&text_color=C9D1D9&border_color=30363D" alt="Most used languages" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=rohit1004rk&background=0B0F14&border=30363D&stroke=30363D&ring=FFB454&fire=FFB454&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=4FD8C4&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" width="100%" />
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=rohit1004rk&background=0B0F14&border=30363D&stroke=30363D&ring=FFB454&fire=FFB454&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=4FD8C4&sideLabels=C9D1D9&dates=8B949E&width=500" alt="GitHub streak" width="100%" />
 
 </div>
 
