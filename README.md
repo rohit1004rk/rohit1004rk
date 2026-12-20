@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Rohit Kumar
 
-### 🚀 MERN Stack Developer | 🤖 AI/ML & NLP | 🎓 B.Tech CSE (AI)
+### MERN Stack Developer | B.Tech CSE (AI)
 
 Open to internships · Patna, Bihar, India
 
