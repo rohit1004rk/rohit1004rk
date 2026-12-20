@@ -2,9 +2,7 @@
 
 # Hi 👋, I'm Rohit Kumar
 
-### MERN Stack Developer | B.Tech CSE (AI)
-
-Open to internships · Patna, Bihar, India
+### Full Stack Developer
 
 <img src="https://komarev.com/ghpvc/?username=rohit1004rk&label=Profile%20views&color=0A66C2&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/rohit1004rk?label=Followers&logo=github&style=for-the-badge&color=181717" alt="Followers" />
