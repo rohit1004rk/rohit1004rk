@@ -126,6 +126,5 @@
 <a href="mailto:rohitkumar102004rk@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 *“Learn every day, grow in life, build your future, and succeed.”
-* 🚀
-
+* 
 </div>
